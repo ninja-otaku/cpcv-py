@@ -1,0 +1,4 @@
+# file: C:\Work\Projects\cpcv-py\src\cpcv\__init__.py
+# hypothesis_version: 6.151.9
+
+['0.1.0', 'CPCVSplitter', 'DSRCorrection', 'HRPPortfolio']
